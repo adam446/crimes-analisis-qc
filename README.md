@@ -148,3 +148,4 @@ Si le nombre de règles augmente fortement, le système peut devenir plus diffic
 # systeme-expert-incidents-ti
 # crimes-analisis-qc
 # crimes-analisis-qc
+# crimes-analisis-qc
