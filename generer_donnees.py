@@ -70,6 +70,16 @@ QUARTIERS_SPVM = [
     "Villeray-Saint-Michel-Parc-Extension",
 ]
 
+CENTRES_QUARTIERS_SPVM = {
+    "Ahuntsic-Cartierville": {"latitude": 45.5448, "longitude": -73.6670},
+    "Cote-des-Neiges-Notre-Dame-de-Grace": {"latitude": 45.4765, "longitude": -73.6147},
+    "Le Plateau-Mont-Royal": {"latitude": 45.5232, "longitude": -73.5827},
+    "Mercier-Hochelaga-Maisonneuve": {"latitude": 45.5765, "longitude": -73.5369},
+    "Rosemont-La Petite-Patrie": {"latitude": 45.5501, "longitude": -73.5853},
+    "Ville-Marie": {"latitude": 45.5088, "longitude": -73.5540},
+    "Villeray-Saint-Michel-Parc-Extension": {"latitude": 45.5575, "longitude": -73.6127},
+}
+
 CATEGORIES_SPVM = [
     "Introduction",
     "Mefait",
@@ -219,8 +229,9 @@ def generer_crime_spvm(numero):
     recurrence_lieu = "oui" if signalements_30j >= 8 or random.random() < 0.18 else "non"
     proximite_ecole = "oui" if random.random() < 0.22 else "non"
 
-    longitude = round(random.uniform(-73.75, -73.48), 6)
-    latitude = round(random.uniform(45.41, 45.7), 6)
+    centre = CENTRES_QUARTIERS_SPVM[quartier]
+    latitude = round(centre["latitude"] + random.uniform(-0.018, 0.018), 6)
+    longitude = round(centre["longitude"] + random.uniform(-0.025, 0.025), 6)
     date_evenement = date(2026, 6, 1) - timedelta(days=random.randint(0, 365))
 
     crime = {
