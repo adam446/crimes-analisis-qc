@@ -60,6 +60,36 @@ DESCRIPTIONS = {
     ],
 }
 
+QUARTIERS_SPVM = [
+    "Ahuntsic-Cartierville",
+    "Cote-des-Neiges-Notre-Dame-de-Grace",
+    "Le Plateau-Mont-Royal",
+    "Mercier-Hochelaga-Maisonneuve",
+    "Rosemont-La Petite-Patrie",
+    "Ville-Marie",
+    "Villeray-Saint-Michel-Parc-Extension",
+]
+
+CATEGORIES_SPVM = [
+    "Introduction",
+    "Mefait",
+    "Vol dans / sur vehicule",
+    "Vol de vehicule a moteur",
+    "Vol qualifie",
+    "Infraction entrainant la mort",
+    "Homicide",
+]
+
+DESCRIPTIONS_SPVM = {
+    "Introduction": "Introduction signalee dans un batiment residentiel ou commercial.",
+    "Mefait": "Dommage materiel ou vandalisme signale.",
+    "Vol dans / sur vehicule": "Objet vole dans ou sur un vehicule.",
+    "Vol de vehicule a moteur": "Vehicule motorise declare vole.",
+    "Vol qualifie": "Vol avec menace, violence ou intimidation.",
+    "Infraction entrainant la mort": "Infraction grave ayant entraine un deces.",
+    "Homicide": "Homicide signale aux services policiers.",
+}
+
 
 def determiner_priorite_reference(incident):
     """Calcule une priorité fictive cohérente pour le jeu de données."""
@@ -143,12 +173,85 @@ def generer_incident(numero):
     return incident
 
 
+def determiner_priorite_crime_reference(crime):
+    score = 0
+
+    if crime["categorie"] in ["Homicide", "Infraction entrainant la mort"]:
+        score += 70
+    if crime["categorie"] in ["Vol qualifie", "Introduction"]:
+        score += 35
+    if crime["categorie"] in ["Vol de vehicule a moteur", "Vol dans / sur vehicule"]:
+        score += 20
+    if crime["quart"] == "Nuit":
+        score += 15
+    if crime["signalements_30j"] >= 8:
+        score += 30
+    elif crime["signalements_30j"] >= 4:
+        score += 15
+    if crime["proximite_ecole"] == "oui":
+        score += 20
+    if crime["recurrence_lieu"] == "oui":
+        score += 25
+    if crime["categorie"] == "Mefait":
+        score -= 10
+
+    score = max(score, 0)
+
+    if score <= 20:
+        return "Faible"
+    if score <= 45:
+        return "Moyenne"
+    if score <= 75:
+        return "Élevée"
+    return "Critique"
+
+
+def generer_crime_spvm(numero):
+    quartier = random.choice(QUARTIERS_SPVM)
+    categorie = random.choices(
+        CATEGORIES_SPVM,
+        weights=[22, 20, 24, 15, 12, 4, 3],
+        k=1,
+    )[0]
+    signalements_30j = random.choice(
+        [random.randint(0, 3), random.randint(4, 7), random.randint(8, 15)]
+    )
+    recurrence_lieu = "oui" if signalements_30j >= 8 or random.random() < 0.18 else "non"
+    proximite_ecole = "oui" if random.random() < 0.22 else "non"
+
+    longitude = round(random.uniform(-73.75, -73.48), 6)
+    latitude = round(random.uniform(45.41, 45.7), 6)
+    date_evenement = date(2026, 6, 1) - timedelta(days=random.randint(0, 365))
+
+    crime = {
+        "crime_id": f"SPVM-{numero:04d}",
+        "date_evenement": date_evenement.isoformat(),
+        "quart": random.choice(["Jour", "Soir", "Nuit"]),
+        "quartier": quartier,
+        "pdq": random.randint(1, 49),
+        "categorie": categorie,
+        "longitude": longitude,
+        "latitude": latitude,
+        "signalements_30j": signalements_30j,
+        "proximite_ecole": proximite_ecole,
+        "recurrence_lieu": recurrence_lieu,
+        "description": DESCRIPTIONS_SPVM[categorie],
+    }
+    crime["priorite_reference"] = determiner_priorite_crime_reference(crime)
+    return crime
+
+
 def main():
     random.seed(42)
     incidents = [generer_incident(numero) for numero in range(1, 201)]
     df = pd.DataFrame(incidents)
     df.to_csv("incidents_ti_synthetiques.csv", index=False)
     print("Fichier incidents_ti_synthetiques.csv généré avec 200 incidents.")
+
+    crimes_spvm = [generer_crime_spvm(numero) for numero in range(1, 301)]
+    df_crimes = pd.DataFrame(crimes_spvm)
+    df_crimes.to_csv("crimes_spvm_synthetiques.csv", index=False)
+    print("Fichier crimes_spvm_synthetiques.csv généré avec 300 crimes SPVM synthétiques.")
 
 
 if __name__ == "__main__":
