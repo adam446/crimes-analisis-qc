@@ -1,0 +1,201 @@
+incident_id,date_creation,departement,categorie,nombre_utilisateurs_touches,service_bloque,risque_securite,impact_financier,solution_contournement,anciennete_incident_h,description,priorite_reference
+INC-0001,2026-05-26,Production,Application inaccessible,8,oui,oui,élevé,oui,7,Une application métier est inaccessible pour les utilisateurs.,Critique
+INC-0002,2026-05-22,Direction,Réseau,15,non,non,faible,non,14,Des ralentissements réseau perturbent le travail du département.,Moyenne
+INC-0003,2026-05-07,Ressources humaines,Accès utilisateur,1,non,non,faible,oui,20,Un utilisateur ne peut pas accéder à son compte.,Faible
+INC-0004,2026-05-31,Production,Courriel,6,non,non,moyen,non,6,La réception des courriels est perturbée.,Moyenne
+INC-0005,2026-05-26,Support client,Performance,26,oui,non,élevé,non,14,Les temps de chargement sont anormalement élevés.,Critique
+INC-0006,2026-05-06,Production,Application inaccessible,16,oui,non,élevé,non,4,Une application métier est inaccessible pour les utilisateurs.,Critique
+INC-0007,2026-05-20,Support client,Sécurité,18,non,oui,faible,oui,15,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0008,2026-05-30,Ressources humaines,Performance,28,non,non,élevé,non,13,Le système répond lentement pendant les opérations courantes.,Élevée
+INC-0009,2026-05-11,Support client,Application inaccessible,15,oui,non,faible,non,8,Une application métier est inaccessible pour les utilisateurs.,Élevée
+INC-0010,2026-05-04,Production,Performance,8,non,non,faible,non,25,Les temps de chargement sont anormalement élevés.,Élevée
+INC-0011,2026-05-17,Direction,Base de données,15,oui,non,moyen,non,9,La base de données présente des erreurs de connexion.,Critique
+INC-0012,2026-05-06,Finance,Sécurité,16,non,oui,faible,oui,11,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0013,2026-05-21,Support client,Base de données,30,oui,non,élevé,oui,67,Des requêtes importantes échouent dans l'application.,Critique
+INC-0014,2026-05-12,Direction,Courriel,6,oui,non,élevé,non,29,La réception des courriels est perturbée.,Critique
+INC-0015,2026-05-07,Ressources humaines,Application inaccessible,35,oui,non,élevé,non,24,Le portail interne ne répond plus correctement.,Critique
+INC-0016,2026-05-07,Ressources humaines,Application inaccessible,46,oui,oui,moyen,oui,21,Une application métier est inaccessible pour les utilisateurs.,Critique
+INC-0017,2026-05-07,Ressources humaines,Accès utilisateur,4,non,non,faible,non,16,Un utilisateur ne peut pas accéder à son compte.,Faible
+INC-0018,2026-06-01,Finance,Réseau,46,oui,non,élevé,non,10,Des ralentissements réseau perturbent le travail du département.,Critique
+INC-0019,2026-05-15,TI,Courriel,10,non,non,faible,non,62,La réception des courriels est perturbée.,Élevée
+INC-0020,2026-05-13,Production,Sécurité,57,oui,oui,élevé,oui,1,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0021,2026-05-10,Production,Accès utilisateur,14,oui,non,élevé,non,38,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0022,2026-05-29,Ressources humaines,Performance,30,non,non,élevé,oui,64,Le système répond lentement pendant les opérations courantes.,Élevée
+INC-0023,2026-05-23,Direction,Accès utilisateur,19,oui,non,moyen,non,59,Un utilisateur ne peut pas accéder à son compte.,Critique
+INC-0024,2026-05-10,Production,Performance,28,oui,non,moyen,oui,5,Les temps de chargement sont anormalement élevés.,Élevée
+INC-0025,2026-05-08,Ressources humaines,Performance,4,non,non,faible,non,10,Le système répond lentement pendant les opérations courantes.,Faible
+INC-0026,2026-05-06,Production,Performance,28,non,non,moyen,oui,2,Les temps de chargement sont anormalement élevés.,Moyenne
+INC-0027,2026-05-04,Direction,Base de données,10,oui,non,élevé,non,47,Des requêtes importantes échouent dans l'application.,Critique
+INC-0028,2026-05-07,Direction,Base de données,7,oui,non,élevé,non,67,La base de données présente des erreurs de connexion.,Critique
+INC-0029,2026-05-25,TI,Base de données,22,oui,non,moyen,non,8,La base de données présente des erreurs de connexion.,Critique
+INC-0030,2026-05-27,Production,Accès utilisateur,2,non,non,faible,non,9,Des droits d'accès doivent être rétablis rapidement.,Faible
+INC-0031,2026-05-10,Finance,Application inaccessible,40,oui,non,élevé,oui,7,Le portail interne ne répond plus correctement.,Élevée
+INC-0032,2026-05-11,Finance,Accès utilisateur,78,oui,non,élevé,non,18,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0033,2026-05-23,TI,Matériel,46,oui,non,moyen,non,5,Un poste de travail présente une panne matérielle.,Critique
+INC-0034,2026-05-11,Ressources humaines,Matériel,30,non,non,élevé,non,4,Un équipement informatique ne fonctionne plus correctement.,Élevée
+INC-0035,2026-05-25,TI,Sécurité,18,oui,oui,moyen,non,4,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0036,2026-05-25,Direction,Application inaccessible,64,oui,non,élevé,non,9,Une application métier est inaccessible pour les utilisateurs.,Critique
+INC-0037,2026-05-06,Support client,Courriel,19,oui,oui,faible,non,53,Des utilisateurs ne peuvent plus envoyer de courriels.,Critique
+INC-0038,2026-05-24,Support client,Courriel,29,non,non,élevé,oui,5,Des utilisateurs ne peuvent plus envoyer de courriels.,Moyenne
+INC-0039,2026-05-28,Finance,Performance,21,non,non,moyen,oui,49,Le système répond lentement pendant les opérations courantes.,Moyenne
+INC-0040,2026-06-01,Finance,Matériel,27,non,non,moyen,oui,62,Un poste de travail présente une panne matérielle.,Moyenne
+INC-0041,2026-05-20,Ventes,Réseau,74,oui,non,moyen,non,5,Des ralentissements réseau perturbent le travail du département.,Critique
+INC-0042,2026-05-19,Production,Matériel,9,non,non,moyen,oui,30,Un équipement informatique ne fonctionne plus correctement.,Moyenne
+INC-0043,2026-05-24,Support client,Courriel,25,non,non,élevé,oui,19,Des utilisateurs ne peuvent plus envoyer de courriels.,Moyenne
+INC-0044,2026-05-13,TI,Application inaccessible,10,oui,non,moyen,non,1,Une application métier est inaccessible pour les utilisateurs.,Élevée
+INC-0045,2026-05-14,Ressources humaines,Base de données,49,oui,non,élevé,non,2,La base de données présente des erreurs de connexion.,Critique
+INC-0046,2026-05-19,TI,Matériel,6,oui,non,faible,non,47,Un poste de travail présente une panne matérielle.,Critique
+INC-0047,2026-05-19,Finance,Sécurité,46,oui,oui,moyen,non,6,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0048,2026-05-04,Production,Performance,30,non,non,élevé,non,16,Les temps de chargement sont anormalement élevés.,Élevée
+INC-0049,2026-05-21,Ressources humaines,Courriel,22,non,non,moyen,non,6,Des utilisateurs ne peuvent plus envoyer de courriels.,Élevée
+INC-0050,2026-05-17,TI,Performance,1,non,non,moyen,oui,16,Le système répond lentement pendant les opérations courantes.,Faible
+INC-0051,2026-05-25,Production,Courriel,29,non,non,moyen,oui,50,Des utilisateurs ne peuvent plus envoyer de courriels.,Moyenne
+INC-0052,2026-05-24,Production,Sécurité,34,non,oui,élevé,non,20,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0053,2026-05-08,TI,Accès utilisateur,10,oui,non,faible,non,71,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0054,2026-05-23,Finance,Accès utilisateur,2,non,non,faible,oui,28,Un utilisateur ne peut pas accéder à son compte.,Faible
+INC-0055,2026-05-29,Production,Courriel,38,oui,oui,élevé,non,10,La réception des courriels est perturbée.,Critique
+INC-0056,2026-05-18,Ventes,Courriel,29,oui,oui,moyen,oui,16,Des utilisateurs ne peuvent plus envoyer de courriels.,Critique
+INC-0057,2026-05-27,TI,Matériel,14,oui,non,faible,non,5,Un équipement informatique ne fonctionne plus correctement.,Élevée
+INC-0058,2026-05-30,Ressources humaines,Réseau,19,non,non,faible,oui,18,La connexion réseau est instable pour plusieurs postes.,Faible
+INC-0059,2026-05-06,TI,Accès utilisateur,29,oui,non,moyen,non,63,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0060,2026-05-13,Ventes,Application inaccessible,80,oui,non,élevé,non,22,Le portail interne ne répond plus correctement.,Critique
+INC-0061,2026-05-18,Finance,Application inaccessible,63,oui,non,élevé,non,58,Le portail interne ne répond plus correctement.,Critique
+INC-0062,2026-05-29,Ressources humaines,Matériel,6,non,non,faible,non,45,Un équipement informatique ne fonctionne plus correctement.,Élevée
+INC-0063,2026-05-29,TI,Matériel,26,non,non,moyen,non,19,Un poste de travail présente une panne matérielle.,Élevée
+INC-0064,2026-05-24,Support client,Réseau,11,oui,non,moyen,non,8,La connexion réseau est instable pour plusieurs postes.,Élevée
+INC-0065,2026-05-15,TI,Courriel,8,non,non,faible,oui,3,Des utilisateurs ne peuvent plus envoyer de courriels.,Faible
+INC-0066,2026-05-17,Finance,Accès utilisateur,12,oui,non,élevé,non,17,Un utilisateur ne peut pas accéder à son compte.,Critique
+INC-0067,2026-05-23,Ventes,Base de données,24,oui,non,élevé,non,43,Des requêtes importantes échouent dans l'application.,Critique
+INC-0068,2026-05-31,Support client,Base de données,55,oui,non,élevé,oui,21,Des requêtes importantes échouent dans l'application.,Élevée
+INC-0069,2026-05-22,Production,Courriel,25,non,non,moyen,non,57,La réception des courriels est perturbée.,Élevée
+INC-0070,2026-05-07,Support client,Courriel,1,non,oui,moyen,oui,13,Des utilisateurs ne peuvent plus envoyer de courriels.,Moyenne
+INC-0071,2026-05-25,TI,Matériel,35,non,non,élevé,non,8,Un poste de travail présente une panne matérielle.,Élevée
+INC-0072,2026-05-07,Ressources humaines,Application inaccessible,15,oui,non,faible,non,9,Une application métier est inaccessible pour les utilisateurs.,Élevée
+INC-0073,2026-05-30,TI,Sécurité,28,non,oui,moyen,oui,7,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0074,2026-05-15,Direction,Accès utilisateur,49,oui,non,élevé,non,43,Un utilisateur ne peut pas accéder à son compte.,Critique
+INC-0075,2026-05-29,Finance,Courriel,28,non,non,élevé,non,15,La réception des courriels est perturbée.,Élevée
+INC-0076,2026-05-08,Ventes,Sécurité,19,non,oui,faible,non,61,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0077,2026-05-11,Direction,Courriel,15,non,non,moyen,non,15,La réception des courriels est perturbée.,Moyenne
+INC-0078,2026-05-09,Production,Application inaccessible,70,oui,non,moyen,non,11,Le portail interne ne répond plus correctement.,Critique
+INC-0079,2026-05-07,Ressources humaines,Accès utilisateur,2,non,non,faible,non,18,Un utilisateur ne peut pas accéder à son compte.,Faible
+INC-0080,2026-05-18,Ventes,Application inaccessible,24,non,non,moyen,non,1,Le portail interne ne répond plus correctement.,Élevée
+INC-0081,2026-05-22,Production,Performance,7,non,non,moyen,oui,64,Le système répond lentement pendant les opérations courantes.,Moyenne
+INC-0082,2026-05-29,Production,Application inaccessible,39,oui,non,moyen,non,1,Une application métier est inaccessible pour les utilisateurs.,Critique
+INC-0083,2026-05-19,Direction,Base de données,64,oui,non,élevé,oui,56,Des requêtes importantes échouent dans l'application.,Critique
+INC-0084,2026-05-24,Finance,Sécurité,12,oui,oui,élevé,non,20,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0085,2026-05-26,Finance,Courriel,15,oui,oui,moyen,oui,29,La réception des courriels est perturbée.,Critique
+INC-0086,2026-05-11,Support client,Accès utilisateur,17,oui,non,faible,oui,3,Un utilisateur ne peut pas accéder à son compte.,Moyenne
+INC-0087,2026-05-16,Ressources humaines,Réseau,2,non,non,faible,non,13,La connexion réseau est instable pour plusieurs postes.,Faible
+INC-0088,2026-05-31,Production,Application inaccessible,12,oui,non,élevé,non,5,Le portail interne ne répond plus correctement.,Critique
+INC-0089,2026-05-13,Support client,Matériel,65,oui,non,moyen,non,11,Un poste de travail présente une panne matérielle.,Critique
+INC-0090,2026-05-19,Ventes,Performance,7,non,non,moyen,oui,4,Les temps de chargement sont anormalement élevés.,Faible
+INC-0091,2026-05-06,Support client,Courriel,47,oui,non,élevé,non,3,La réception des courriels est perturbée.,Critique
+INC-0092,2026-05-05,Finance,Matériel,9,non,oui,moyen,oui,12,Un poste de travail présente une panne matérielle.,Élevée
+INC-0093,2026-05-29,Support client,Réseau,10,oui,non,faible,oui,20,Des ralentissements réseau perturbent le travail du département.,Moyenne
+INC-0094,2026-05-27,Direction,Accès utilisateur,79,oui,non,moyen,non,5,Un utilisateur ne peut pas accéder à son compte.,Critique
+INC-0095,2026-05-09,Direction,Matériel,6,oui,oui,élevé,non,14,Un poste de travail présente une panne matérielle.,Critique
+INC-0096,2026-05-18,Support client,Application inaccessible,17,oui,non,moyen,non,56,Le portail interne ne répond plus correctement.,Critique
+INC-0097,2026-05-13,TI,Accès utilisateur,10,oui,non,faible,non,10,Un utilisateur ne peut pas accéder à son compte.,Élevée
+INC-0098,2026-05-27,Finance,Accès utilisateur,28,oui,non,élevé,non,24,Un utilisateur ne peut pas accéder à son compte.,Critique
+INC-0099,2026-05-05,Ventes,Accès utilisateur,3,non,non,moyen,oui,7,Des droits d'accès doivent être rétablis rapidement.,Faible
+INC-0100,2026-05-18,Direction,Matériel,19,non,non,faible,non,35,Un poste de travail présente une panne matérielle.,Élevée
+INC-0101,2026-05-08,Finance,Matériel,57,oui,non,élevé,non,19,Un équipement informatique ne fonctionne plus correctement.,Critique
+INC-0102,2026-05-26,Finance,Application inaccessible,42,oui,non,élevé,oui,12,Une application métier est inaccessible pour les utilisateurs.,Élevée
+INC-0103,2026-05-30,Direction,Base de données,60,oui,non,élevé,non,19,Des requêtes importantes échouent dans l'application.,Critique
+INC-0104,2026-05-30,Ventes,Performance,10,oui,non,faible,non,10,Le système répond lentement pendant les opérations courantes.,Élevée
+INC-0105,2026-05-07,Direction,Matériel,12,oui,non,élevé,non,3,Un poste de travail présente une panne matérielle.,Critique
+INC-0106,2026-05-20,Production,Application inaccessible,65,oui,non,élevé,non,20,Le portail interne ne répond plus correctement.,Critique
+INC-0107,2026-05-05,Support client,Sécurité,60,oui,oui,moyen,non,41,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0108,2026-05-12,TI,Application inaccessible,39,oui,non,moyen,non,18,Le portail interne ne répond plus correctement.,Critique
+INC-0109,2026-05-02,Support client,Base de données,62,oui,non,élevé,non,14,Des requêtes importantes échouent dans l'application.,Critique
+INC-0110,2026-05-28,Ressources humaines,Accès utilisateur,6,oui,non,moyen,oui,13,Un utilisateur ne peut pas accéder à son compte.,Moyenne
+INC-0111,2026-05-23,Ressources humaines,Base de données,10,oui,non,faible,non,8,Des requêtes importantes échouent dans l'application.,Élevée
+INC-0112,2026-05-05,Support client,Accès utilisateur,2,non,non,faible,non,3,Des droits d'accès doivent être rétablis rapidement.,Faible
+INC-0113,2026-05-28,Finance,Courriel,16,oui,non,élevé,non,53,Des utilisateurs ne peuvent plus envoyer de courriels.,Critique
+INC-0114,2026-05-21,Finance,Accès utilisateur,3,non,non,faible,non,6,Un utilisateur ne peut pas accéder à son compte.,Faible
+INC-0115,2026-05-08,Finance,Sécurité,65,oui,oui,moyen,non,5,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0116,2026-05-29,Ventes,Réseau,8,oui,non,moyen,non,18,La connexion réseau est instable pour plusieurs postes.,Élevée
+INC-0117,2026-05-23,Ressources humaines,Matériel,5,non,non,faible,non,1,Un poste de travail présente une panne matérielle.,Moyenne
+INC-0118,2026-05-31,Finance,Sécurité,14,oui,oui,élevé,non,9,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0119,2026-05-21,TI,Performance,5,non,non,faible,oui,2,Les temps de chargement sont anormalement élevés.,Faible
+INC-0120,2026-05-31,Support client,Base de données,12,non,non,faible,oui,8,La base de données présente des erreurs de connexion.,Faible
+INC-0121,2026-05-23,Finance,Sécurité,33,non,oui,élevé,non,5,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0122,2026-05-10,Support client,Réseau,71,oui,non,élevé,non,19,Des ralentissements réseau perturbent le travail du département.,Critique
+INC-0123,2026-05-22,TI,Performance,6,non,non,faible,oui,5,Les temps de chargement sont anormalement élevés.,Faible
+INC-0124,2026-05-05,TI,Courriel,11,non,non,moyen,non,27,Des utilisateurs ne peuvent plus envoyer de courriels.,Élevée
+INC-0125,2026-05-11,Direction,Matériel,62,oui,non,élevé,non,34,Un poste de travail présente une panne matérielle.,Critique
+INC-0126,2026-05-18,Finance,Base de données,24,non,oui,élevé,oui,23,La base de données présente des erreurs de connexion.,Critique
+INC-0127,2026-05-03,Direction,Base de données,15,oui,non,moyen,non,24,La base de données présente des erreurs de connexion.,Critique
+INC-0128,2026-05-18,TI,Performance,38,oui,non,moyen,non,36,Le système répond lentement pendant les opérations courantes.,Critique
+INC-0129,2026-05-03,Support client,Sécurité,5,non,oui,moyen,non,70,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0130,2026-05-28,Support client,Sécurité,6,oui,oui,faible,oui,54,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0131,2026-05-30,Finance,Performance,34,non,non,élevé,non,45,Les temps de chargement sont anormalement élevés.,Critique
+INC-0132,2026-05-23,Ventes,Sécurité,19,oui,oui,faible,non,1,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0133,2026-05-13,Ressources humaines,Sécurité,80,oui,oui,moyen,non,13,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0134,2026-05-08,Direction,Base de données,62,oui,non,élevé,non,27,Des requêtes importantes échouent dans l'application.,Critique
+INC-0135,2026-05-20,Production,Accès utilisateur,1,non,non,faible,non,40,Des droits d'accès doivent être rétablis rapidement.,Moyenne
+INC-0136,2026-05-09,Ventes,Application inaccessible,50,oui,non,moyen,non,19,Le portail interne ne répond plus correctement.,Critique
+INC-0137,2026-05-31,Ventes,Base de données,6,oui,non,faible,non,8,Des requêtes importantes échouent dans l'application.,Élevée
+INC-0138,2026-06-01,Ventes,Matériel,40,oui,non,moyen,non,24,Un équipement informatique ne fonctionne plus correctement.,Critique
+INC-0139,2026-05-05,Ventes,Courriel,14,oui,non,faible,non,8,La réception des courriels est perturbée.,Élevée
+INC-0140,2026-05-23,Ventes,Base de données,24,non,non,moyen,non,48,La base de données présente des erreurs de connexion.,Élevée
+INC-0141,2026-05-02,Ventes,Courriel,8,non,non,faible,oui,46,Des utilisateurs ne peuvent plus envoyer de courriels.,Faible
+INC-0142,2026-05-28,Support client,Base de données,13,oui,non,faible,non,24,La base de données présente des erreurs de connexion.,Élevée
+INC-0143,2026-05-21,TI,Sécurité,59,oui,oui,élevé,non,8,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0144,2026-05-27,Production,Application inaccessible,17,oui,non,élevé,non,10,Le portail interne ne répond plus correctement.,Critique
+INC-0145,2026-05-08,Ressources humaines,Accès utilisateur,21,oui,oui,élevé,non,51,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0146,2026-05-15,Support client,Réseau,40,oui,non,élevé,non,23,Des ralentissements réseau perturbent le travail du département.,Critique
+INC-0147,2026-05-17,Production,Performance,37,oui,non,moyen,non,69,Les temps de chargement sont anormalement élevés.,Critique
+INC-0148,2026-05-31,Ventes,Sécurité,19,non,oui,faible,non,20,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0149,2026-05-13,Production,Application inaccessible,67,oui,non,moyen,non,5,Une application métier est inaccessible pour les utilisateurs.,Critique
+INC-0150,2026-06-01,Ressources humaines,Réseau,15,oui,non,faible,non,8,La connexion réseau est instable pour plusieurs postes.,Élevée
+INC-0151,2026-05-09,Ventes,Courriel,38,oui,non,élevé,non,59,La réception des courriels est perturbée.,Critique
+INC-0152,2026-05-14,Ressources humaines,Matériel,19,oui,non,faible,oui,10,Un équipement informatique ne fonctionne plus correctement.,Moyenne
+INC-0153,2026-05-27,TI,Performance,9,non,non,moyen,non,15,Les temps de chargement sont anormalement élevés.,Moyenne
+INC-0154,2026-05-22,Production,Performance,41,oui,non,élevé,oui,52,Le système répond lentement pendant les opérations courantes.,Critique
+INC-0155,2026-05-23,Ventes,Application inaccessible,10,oui,non,faible,non,23,Une application métier est inaccessible pour les utilisateurs.,Élevée
+INC-0156,2026-05-12,TI,Sécurité,5,oui,oui,faible,non,7,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0157,2026-05-08,TI,Accès utilisateur,29,oui,non,élevé,non,40,Un utilisateur ne peut pas accéder à son compte.,Critique
+INC-0158,2026-05-28,Direction,Courriel,5,non,non,moyen,oui,61,La réception des courriels est perturbée.,Moyenne
+INC-0159,2026-05-19,TI,Courriel,57,oui,oui,moyen,non,33,Des utilisateurs ne peuvent plus envoyer de courriels.,Critique
+INC-0160,2026-05-31,Direction,Réseau,2,non,non,faible,non,1,Des ralentissements réseau perturbent le travail du département.,Faible
+INC-0161,2026-05-12,TI,Application inaccessible,24,oui,non,moyen,non,66,Le portail interne ne répond plus correctement.,Critique
+INC-0162,2026-05-20,TI,Matériel,25,non,non,moyen,oui,36,Un équipement informatique ne fonctionne plus correctement.,Moyenne
+INC-0163,2026-05-28,Production,Accès utilisateur,49,oui,non,élevé,non,16,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0164,2026-05-31,Ressources humaines,Application inaccessible,8,oui,oui,faible,non,40,Le portail interne ne répond plus correctement.,Critique
+INC-0165,2026-05-11,Ventes,Accès utilisateur,52,oui,non,moyen,non,6,Un utilisateur ne peut pas accéder à son compte.,Critique
+INC-0166,2026-05-10,Ventes,Performance,63,oui,non,élevé,non,21,Les temps de chargement sont anormalement élevés.,Critique
+INC-0167,2026-05-19,Ventes,Base de données,13,oui,non,faible,non,28,Des requêtes importantes échouent dans l'application.,Critique
+INC-0168,2026-05-11,Direction,Base de données,10,oui,non,élevé,oui,10,La base de données présente des erreurs de connexion.,Critique
+INC-0169,2026-05-09,Support client,Application inaccessible,33,oui,non,élevé,oui,4,Le portail interne ne répond plus correctement.,Élevée
+INC-0170,2026-05-16,Ressources humaines,Accès utilisateur,40,oui,non,élevé,non,18,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0171,2026-05-09,Ventes,Application inaccessible,14,non,non,faible,non,7,Une application métier est inaccessible pour les utilisateurs.,Moyenne
+INC-0172,2026-05-06,Finance,Performance,19,non,non,faible,oui,49,Le système répond lentement pendant les opérations courantes.,Faible
+INC-0173,2026-05-09,Ventes,Sécurité,32,non,oui,élevé,non,3,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0174,2026-06-01,Ressources humaines,Réseau,18,oui,non,faible,non,4,La connexion réseau est instable pour plusieurs postes.,Élevée
+INC-0175,2026-05-09,Direction,Courriel,32,non,non,moyen,oui,26,Des utilisateurs ne peuvent plus envoyer de courriels.,Moyenne
+INC-0176,2026-05-16,Direction,Performance,12,non,oui,faible,oui,37,Les temps de chargement sont anormalement élevés.,Élevée
+INC-0177,2026-05-10,Support client,Sécurité,26,non,oui,moyen,non,7,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0178,2026-05-30,TI,Application inaccessible,45,oui,non,élevé,non,1,Le portail interne ne répond plus correctement.,Critique
+INC-0179,2026-05-17,Support client,Matériel,7,non,non,moyen,oui,69,Un poste de travail présente une panne matérielle.,Moyenne
+INC-0180,2026-05-08,Finance,Application inaccessible,13,oui,non,moyen,non,1,Le portail interne ne répond plus correctement.,Élevée
+INC-0181,2026-05-30,Finance,Performance,73,oui,non,élevé,non,69,Les temps de chargement sont anormalement élevés.,Critique
+INC-0182,2026-05-21,Finance,Application inaccessible,26,non,non,élevé,oui,5,Le portail interne ne répond plus correctement.,Moyenne
+INC-0183,2026-05-07,Ventes,Base de données,59,oui,non,moyen,oui,49,La base de données présente des erreurs de connexion.,Élevée
+INC-0184,2026-05-27,Production,Matériel,20,oui,non,élevé,non,5,Un poste de travail présente une panne matérielle.,Critique
+INC-0185,2026-05-19,Ventes,Matériel,10,oui,oui,moyen,non,21,Un poste de travail présente une panne matérielle.,Critique
+INC-0186,2026-05-17,Support client,Application inaccessible,8,oui,non,moyen,non,17,Une application métier est inaccessible pour les utilisateurs.,Élevée
+INC-0187,2026-05-26,Finance,Base de données,12,oui,non,élevé,non,63,Des requêtes importantes échouent dans l'application.,Critique
+INC-0188,2026-05-28,Finance,Base de données,25,non,non,élevé,non,66,Des requêtes importantes échouent dans l'application.,Critique
+INC-0189,2026-05-21,TI,Accès utilisateur,40,oui,non,élevé,oui,21,Un utilisateur ne peut pas accéder à son compte.,Élevée
+INC-0190,2026-05-30,Direction,Accès utilisateur,15,oui,non,élevé,non,43,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0191,2026-05-13,Production,Courriel,16,non,non,faible,oui,21,Des utilisateurs ne peuvent plus envoyer de courriels.,Faible
+INC-0192,2026-05-11,Direction,Matériel,35,non,non,moyen,non,40,Un poste de travail présente une panne matérielle.,Élevée
+INC-0193,2026-05-09,Ressources humaines,Réseau,45,oui,non,élevé,non,39,La connexion réseau est instable pour plusieurs postes.,Critique
+INC-0194,2026-05-19,Ventes,Sécurité,30,non,oui,moyen,non,24,Des tentatives de connexion inhabituelles ont été détectées.,Critique
+INC-0195,2026-05-23,Finance,Base de données,33,oui,non,élevé,non,8,La base de données présente des erreurs de connexion.,Critique
+INC-0196,2026-05-19,Support client,Application inaccessible,6,oui,oui,moyen,non,46,Le portail interne ne répond plus correctement.,Critique
+INC-0197,2026-05-20,Ressources humaines,Matériel,62,oui,non,élevé,non,23,Un équipement informatique ne fonctionne plus correctement.,Critique
+INC-0198,2026-05-05,Production,Accès utilisateur,14,oui,non,élevé,non,41,Des droits d'accès doivent être rétablis rapidement.,Critique
+INC-0199,2026-05-06,Direction,Sécurité,26,non,oui,moyen,non,6,Une alerte de sécurité nécessite une vérification.,Critique
+INC-0200,2026-05-28,Direction,Application inaccessible,8,oui,non,moyen,non,51,Le portail interne ne répond plus correctement.,Critique
