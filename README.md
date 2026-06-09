@@ -145,3 +145,4 @@ L'incident est critique parce qu'il bloque un service, touche un grand nombre d'
 Ce système repose sur des règles fixes définies à l'avance. Il ne découvre pas automatiquement de nouveaux comportements et ne s'adapte pas seul à l'évolution des incidents.
 
 Si le nombre de règles augmente fortement, le système peut devenir plus difficile à maintenir, à tester et à expliquer. Une approche de Machine Learning pourrait être plus adaptée si l'organisation disposait d'un grand historique d'incidents réels et voulait apprendre automatiquement des tendances à partir des données.
+# systeme-expert-incidents-ti
