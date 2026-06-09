@@ -147,3 +147,4 @@ Ce système repose sur des règles fixes définies à l'avance. Il ne découvre 
 Si le nombre de règles augmente fortement, le système peut devenir plus difficile à maintenir, à tester et à expliquer. Une approche de Machine Learning pourrait être plus adaptée si l'organisation disposait d'un grand historique d'incidents réels et voulait apprendre automatiquement des tendances à partir des données.
 # systeme-expert-incidents-ti
 # crimes-analisis-qc
+# crimes-analisis-qc
