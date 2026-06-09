@@ -1,0 +1,301 @@
+crime_id,date_evenement,quart,quartier,pdq,categorie,longitude,latitude,signalements_30j,proximite_ecole,recurrence_lieu,description,priorite_reference
+SPVM-0001,2025-11-30,Jour,Mercier-Hochelaga-Maisonneuve,32,Introduction,-73.62823,45.425547,5,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0002,2026-03-08,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,37,Introduction,-73.558262,45.538717,14,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0003,2025-09-21,Nuit,Ahuntsic-Cartierville,33,Vol de vehicule a moteur,-73.5392,45.574039,6,non,non,Vehicule motorise declare vole.,Élevée
+SPVM-0004,2025-07-02,Jour,Ahuntsic-Cartierville,20,Vol dans / sur vehicule,-73.690994,45.533295,8,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0005,2025-08-04,Nuit,Villeray-Saint-Michel-Parc-Extension,23,Homicide,-73.540579,45.478714,3,non,non,Homicide signale aux services policiers.,Critique
+SPVM-0006,2025-07-31,Nuit,Villeray-Saint-Michel-Parc-Extension,11,Vol de vehicule a moteur,-73.59608,45.564361,3,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0007,2025-11-03,Jour,Le Plateau-Mont-Royal,18,Homicide,-73.566589,45.437615,12,non,oui,Homicide signale aux services policiers.,Critique
+SPVM-0008,2025-11-12,Soir,Villeray-Saint-Michel-Parc-Extension,10,Vol dans / sur vehicule,-73.68316,45.654631,10,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0009,2026-01-10,Nuit,Rosemont-La Petite-Patrie,24,Vol dans / sur vehicule,-73.724864,45.559528,3,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0010,2026-04-30,Nuit,Mercier-Hochelaga-Maisonneuve,26,Infraction entrainant la mort,-73.578593,45.612214,9,non,oui,Infraction grave ayant entraine un deces.,Critique
+SPVM-0011,2025-09-26,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,44,Infraction entrainant la mort,-73.593958,45.574181,7,non,non,Infraction grave ayant entraine un deces.,Critique
+SPVM-0012,2025-10-25,Jour,Villeray-Saint-Michel-Parc-Extension,45,Introduction,-73.62674,45.697633,0,oui,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0013,2026-03-09,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,26,Vol qualifie,-73.649602,45.672102,2,non,non,"Vol avec menace, violence ou intimidation.",Moyenne
+SPVM-0014,2025-08-02,Jour,Ville-Marie,34,Mefait,-73.692376,45.432602,9,oui,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0015,2026-04-10,Jour,Ville-Marie,21,Vol dans / sur vehicule,-73.688184,45.435906,6,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0016,2026-05-28,Nuit,Le Plateau-Mont-Royal,42,Vol qualifie,-73.71143,45.563847,10,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0017,2026-04-11,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,49,Vol dans / sur vehicule,-73.51781,45.43514,14,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0018,2025-07-29,Nuit,Ahuntsic-Cartierville,47,Vol dans / sur vehicule,-73.575952,45.481968,6,non,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0019,2025-07-06,Jour,Rosemont-La Petite-Patrie,16,Mefait,-73.699065,45.523608,11,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0020,2025-12-21,Jour,Mercier-Hochelaga-Maisonneuve,25,Mefait,-73.746742,45.514718,9,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0021,2026-01-18,Jour,Villeray-Saint-Michel-Parc-Extension,3,Vol qualifie,-73.745494,45.429584,6,non,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0022,2026-01-10,Jour,Ahuntsic-Cartierville,20,Infraction entrainant la mort,-73.605127,45.588654,6,oui,non,Infraction grave ayant entraine un deces.,Critique
+SPVM-0023,2025-12-25,Nuit,Ahuntsic-Cartierville,28,Vol dans / sur vehicule,-73.574543,45.596515,5,non,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0024,2025-06-25,Nuit,Ville-Marie,43,Infraction entrainant la mort,-73.58468,45.425958,1,oui,non,Infraction grave ayant entraine un deces.,Critique
+SPVM-0025,2026-01-20,Jour,Ville-Marie,24,Introduction,-73.61035,45.648527,0,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0026,2025-08-10,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,5,Vol de vehicule a moteur,-73.732755,45.616574,4,non,non,Vehicule motorise declare vole.,Élevée
+SPVM-0027,2025-08-12,Nuit,Mercier-Hochelaga-Maisonneuve,47,Vol dans / sur vehicule,-73.707526,45.634265,15,oui,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0028,2026-05-14,Nuit,Ahuntsic-Cartierville,46,Mefait,-73.501539,45.461899,0,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0029,2026-04-01,Nuit,Ville-Marie,44,Vol dans / sur vehicule,-73.526981,45.575745,6,non,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0030,2025-10-11,Jour,Ahuntsic-Cartierville,24,Introduction,-73.666112,45.435052,7,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0031,2025-08-26,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,10,Mefait,-73.541394,45.466673,5,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0032,2026-06-01,Nuit,Ahuntsic-Cartierville,25,Infraction entrainant la mort,-73.513156,45.685787,13,non,oui,Infraction grave ayant entraine un deces.,Critique
+SPVM-0033,2026-03-21,Nuit,Villeray-Saint-Michel-Parc-Extension,18,Vol de vehicule a moteur,-73.63665,45.688744,11,non,oui,Vehicule motorise declare vole.,Critique
+SPVM-0034,2025-11-12,Jour,Ahuntsic-Cartierville,38,Introduction,-73.724194,45.448719,7,oui,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0035,2025-12-16,Soir,Rosemont-La Petite-Patrie,29,Introduction,-73.643903,45.651251,5,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0036,2025-11-30,Jour,Le Plateau-Mont-Royal,29,Mefait,-73.665211,45.445014,1,non,oui,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0037,2026-02-11,Soir,Le Plateau-Mont-Royal,10,Vol dans / sur vehicule,-73.55973,45.584958,10,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0038,2025-11-06,Soir,Ahuntsic-Cartierville,36,Vol de vehicule a moteur,-73.528576,45.460422,8,non,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0039,2026-02-20,Soir,Ville-Marie,24,Vol dans / sur vehicule,-73.539141,45.474464,0,oui,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0040,2026-04-15,Soir,Ville-Marie,8,Vol dans / sur vehicule,-73.575584,45.644697,0,oui,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0041,2026-03-05,Soir,Ahuntsic-Cartierville,14,Infraction entrainant la mort,-73.74204,45.608132,14,non,oui,Infraction grave ayant entraine un deces.,Critique
+SPVM-0042,2025-11-03,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,31,Mefait,-73.683638,45.49558,8,non,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0043,2025-08-27,Jour,Ahuntsic-Cartierville,25,Introduction,-73.68273,45.698285,3,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0044,2025-12-20,Nuit,Villeray-Saint-Michel-Parc-Extension,15,Vol de vehicule a moteur,-73.645137,45.462147,13,non,oui,Vehicule motorise declare vole.,Critique
+SPVM-0045,2026-03-12,Jour,Ahuntsic-Cartierville,16,Vol qualifie,-73.592323,45.477501,15,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0046,2025-12-21,Nuit,Ville-Marie,45,Mefait,-73.703098,45.4786,5,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0047,2025-09-22,Nuit,Le Plateau-Mont-Royal,20,Vol qualifie,-73.524092,45.645016,10,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0048,2025-07-22,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,9,Vol dans / sur vehicule,-73.607859,45.410198,11,oui,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0049,2025-11-27,Jour,Le Plateau-Mont-Royal,24,Vol de vehicule a moteur,-73.540921,45.655479,2,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0050,2025-07-09,Soir,Ville-Marie,42,Infraction entrainant la mort,-73.552265,45.536692,4,non,non,Infraction grave ayant entraine un deces.,Critique
+SPVM-0051,2025-06-07,Nuit,Le Plateau-Mont-Royal,26,Introduction,-73.715616,45.621361,5,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0052,2026-03-21,Soir,Villeray-Saint-Michel-Parc-Extension,48,Homicide,-73.597301,45.681639,13,non,oui,Homicide signale aux services policiers.,Critique
+SPVM-0053,2026-05-27,Soir,Ahuntsic-Cartierville,14,Mefait,-73.553093,45.507367,9,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0054,2026-03-08,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,32,Vol de vehicule a moteur,-73.645797,45.62245,9,oui,oui,Vehicule motorise declare vole.,Critique
+SPVM-0055,2026-04-25,Jour,Mercier-Hochelaga-Maisonneuve,19,Mefait,-73.564467,45.45717,15,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0056,2026-04-15,Soir,Ahuntsic-Cartierville,39,Mefait,-73.729749,45.683132,0,oui,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0057,2026-02-16,Jour,Rosemont-La Petite-Patrie,27,Vol qualifie,-73.707582,45.439365,10,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0058,2026-05-05,Soir,Ville-Marie,1,Vol dans / sur vehicule,-73.601591,45.552375,2,non,oui,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0059,2026-04-03,Soir,Mercier-Hochelaga-Maisonneuve,26,Introduction,-73.486194,45.547335,3,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0060,2025-10-19,Soir,Mercier-Hochelaga-Maisonneuve,17,Vol dans / sur vehicule,-73.699623,45.422939,2,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0061,2026-02-05,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,4,Vol qualifie,-73.638224,45.629372,0,non,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0062,2025-08-13,Nuit,Villeray-Saint-Michel-Parc-Extension,37,Mefait,-73.519436,45.420071,7,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0063,2026-05-11,Soir,Ville-Marie,6,Homicide,-73.69279,45.465891,1,oui,non,Homicide signale aux services policiers.,Critique
+SPVM-0064,2025-11-10,Nuit,Ville-Marie,21,Vol dans / sur vehicule,-73.731907,45.522549,13,non,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0065,2026-04-11,Jour,Villeray-Saint-Michel-Parc-Extension,37,Mefait,-73.591258,45.629929,3,oui,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0066,2026-01-11,Soir,Villeray-Saint-Michel-Parc-Extension,10,Introduction,-73.58558,45.420865,6,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0067,2025-11-23,Jour,Rosemont-La Petite-Patrie,22,Vol dans / sur vehicule,-73.621691,45.487889,4,oui,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0068,2025-12-30,Nuit,Villeray-Saint-Michel-Parc-Extension,29,Vol de vehicule a moteur,-73.487426,45.476108,15,non,oui,Vehicule motorise declare vole.,Critique
+SPVM-0069,2025-09-10,Soir,Villeray-Saint-Michel-Parc-Extension,4,Vol qualifie,-73.640064,45.550493,2,non,non,"Vol avec menace, violence ou intimidation.",Moyenne
+SPVM-0070,2026-02-19,Jour,Rosemont-La Petite-Patrie,16,Vol de vehicule a moteur,-73.596458,45.460384,0,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0071,2026-05-17,Jour,Ahuntsic-Cartierville,24,Vol dans / sur vehicule,-73.578439,45.445923,5,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0072,2026-01-07,Jour,Mercier-Hochelaga-Maisonneuve,25,Vol dans / sur vehicule,-73.54778,45.609767,7,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0073,2025-06-17,Jour,Ahuntsic-Cartierville,31,Introduction,-73.574071,45.558852,11,oui,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0074,2025-07-07,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,28,Vol dans / sur vehicule,-73.667526,45.690437,12,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0075,2026-05-29,Nuit,Mercier-Hochelaga-Maisonneuve,43,Vol qualifie,-73.581626,45.579501,6,non,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0076,2026-01-19,Nuit,Villeray-Saint-Michel-Parc-Extension,46,Vol qualifie,-73.577039,45.659833,6,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0077,2026-05-19,Nuit,Ville-Marie,32,Mefait,-73.663712,45.45058,8,non,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0078,2026-02-24,Soir,Le Plateau-Mont-Royal,47,Mefait,-73.558821,45.575892,14,oui,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0079,2026-03-28,Nuit,Ville-Marie,17,Mefait,-73.701093,45.438305,3,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0080,2025-12-14,Soir,Ville-Marie,17,Vol de vehicule a moteur,-73.667087,45.638546,1,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0081,2026-02-22,Nuit,Rosemont-La Petite-Patrie,8,Mefait,-73.495039,45.430653,8,non,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0082,2025-10-10,Jour,Villeray-Saint-Michel-Parc-Extension,21,Vol de vehicule a moteur,-73.639518,45.575127,2,oui,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0083,2025-10-13,Soir,Villeray-Saint-Michel-Parc-Extension,14,Vol de vehicule a moteur,-73.665378,45.426824,13,non,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0084,2025-11-17,Jour,Villeray-Saint-Michel-Parc-Extension,3,Vol de vehicule a moteur,-73.641084,45.689945,1,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0085,2026-01-25,Jour,Rosemont-La Petite-Patrie,45,Introduction,-73.567278,45.591739,13,oui,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0086,2025-09-08,Nuit,Le Plateau-Mont-Royal,34,Mefait,-73.493915,45.542219,0,oui,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0087,2026-05-23,Jour,Le Plateau-Mont-Royal,15,Vol dans / sur vehicule,-73.505139,45.645482,6,oui,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0088,2026-01-22,Nuit,Ville-Marie,40,Homicide,-73.739912,45.664198,1,non,non,Homicide signale aux services policiers.,Critique
+SPVM-0089,2025-10-02,Nuit,Ahuntsic-Cartierville,10,Vol dans / sur vehicule,-73.647331,45.568712,0,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0090,2025-06-08,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,27,Vol de vehicule a moteur,-73.609517,45.590611,14,oui,oui,Vehicule motorise declare vole.,Critique
+SPVM-0091,2026-02-18,Soir,Villeray-Saint-Michel-Parc-Extension,46,Vol qualifie,-73.539951,45.651135,0,non,non,"Vol avec menace, violence ou intimidation.",Moyenne
+SPVM-0092,2025-06-23,Jour,Mercier-Hochelaga-Maisonneuve,8,Mefait,-73.660737,45.410794,11,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0093,2025-07-07,Jour,Villeray-Saint-Michel-Parc-Extension,30,Vol dans / sur vehicule,-73.554634,45.672386,9,oui,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0094,2026-04-03,Jour,Le Plateau-Mont-Royal,49,Mefait,-73.567273,45.533539,0,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0095,2025-11-23,Soir,Ahuntsic-Cartierville,12,Introduction,-73.677556,45.62259,5,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0096,2026-03-08,Jour,Ahuntsic-Cartierville,9,Mefait,-73.534027,45.598165,14,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0097,2025-07-24,Soir,Ville-Marie,23,Vol de vehicule a moteur,-73.596385,45.537067,14,non,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0098,2026-05-26,Nuit,Rosemont-La Petite-Patrie,44,Introduction,-73.732899,45.599942,1,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0099,2025-11-16,Jour,Rosemont-La Petite-Patrie,36,Vol de vehicule a moteur,-73.656648,45.606126,6,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0100,2026-05-07,Nuit,Rosemont-La Petite-Patrie,15,Introduction,-73.684959,45.691342,1,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0101,2025-12-22,Jour,Rosemont-La Petite-Patrie,32,Vol dans / sur vehicule,-73.726235,45.554552,5,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0102,2025-07-20,Nuit,Ville-Marie,20,Vol dans / sur vehicule,-73.725458,45.585219,0,oui,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0103,2025-07-29,Soir,Rosemont-La Petite-Patrie,46,Vol dans / sur vehicule,-73.660367,45.632551,3,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0104,2026-01-03,Nuit,Ville-Marie,34,Mefait,-73.657834,45.650666,9,non,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0105,2026-02-21,Jour,Le Plateau-Mont-Royal,8,Vol de vehicule a moteur,-73.639513,45.483744,0,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0106,2026-03-30,Soir,Villeray-Saint-Michel-Parc-Extension,30,Mefait,-73.579025,45.604921,3,oui,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0107,2025-08-06,Soir,Ville-Marie,33,Vol dans / sur vehicule,-73.600629,45.535515,8,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0108,2025-11-17,Soir,Villeray-Saint-Michel-Parc-Extension,39,Vol qualifie,-73.511672,45.556192,1,non,non,"Vol avec menace, violence ou intimidation.",Moyenne
+SPVM-0109,2025-09-12,Soir,Ville-Marie,45,Vol de vehicule a moteur,-73.638559,45.613004,7,oui,non,Vehicule motorise declare vole.,Élevée
+SPVM-0110,2026-03-26,Nuit,Rosemont-La Petite-Patrie,42,Vol qualifie,-73.564615,45.677146,11,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0111,2025-10-31,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,48,Vol dans / sur vehicule,-73.595928,45.603476,13,non,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0112,2026-03-11,Soir,Villeray-Saint-Michel-Parc-Extension,44,Vol dans / sur vehicule,-73.734717,45.487424,3,oui,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0113,2025-06-21,Nuit,Le Plateau-Mont-Royal,36,Introduction,-73.530213,45.439719,11,oui,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0114,2025-06-16,Soir,Villeray-Saint-Michel-Parc-Extension,36,Mefait,-73.499849,45.522391,12,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0115,2025-08-26,Nuit,Ahuntsic-Cartierville,39,Introduction,-73.575139,45.628981,2,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0116,2026-04-01,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,3,Vol de vehicule a moteur,-73.490132,45.623173,1,oui,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0117,2026-03-14,Jour,Mercier-Hochelaga-Maisonneuve,10,Mefait,-73.748476,45.545236,10,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0118,2026-04-28,Nuit,Le Plateau-Mont-Royal,11,Vol dans / sur vehicule,-73.69061,45.463322,2,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0119,2025-07-20,Nuit,Mercier-Hochelaga-Maisonneuve,31,Vol dans / sur vehicule,-73.660612,45.495137,3,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0120,2026-05-12,Nuit,Rosemont-La Petite-Patrie,21,Vol qualifie,-73.501976,45.48071,4,non,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0121,2025-11-22,Nuit,Mercier-Hochelaga-Maisonneuve,33,Vol qualifie,-73.743329,45.559892,12,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0122,2025-08-30,Nuit,Mercier-Hochelaga-Maisonneuve,1,Vol dans / sur vehicule,-73.724092,45.691772,13,oui,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0123,2025-07-05,Jour,Ville-Marie,48,Introduction,-73.48642,45.63481,1,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0124,2026-02-05,Soir,Ville-Marie,27,Introduction,-73.681985,45.430428,3,oui,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0125,2026-04-30,Nuit,Mercier-Hochelaga-Maisonneuve,38,Vol dans / sur vehicule,-73.748407,45.618883,3,oui,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0126,2025-10-20,Soir,Ahuntsic-Cartierville,26,Vol de vehicule a moteur,-73.726644,45.63193,6,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0127,2025-07-12,Jour,Villeray-Saint-Michel-Parc-Extension,20,Vol de vehicule a moteur,-73.520644,45.495544,3,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0128,2026-04-19,Soir,Ville-Marie,14,Vol qualifie,-73.643598,45.568782,2,non,oui,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0129,2025-07-21,Soir,Ville-Marie,13,Vol de vehicule a moteur,-73.711537,45.463358,14,non,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0130,2025-12-14,Soir,Ahuntsic-Cartierville,9,Introduction,-73.696697,45.578373,7,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0131,2025-08-06,Jour,Ville-Marie,37,Vol dans / sur vehicule,-73.583588,45.498646,0,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0132,2026-01-11,Soir,Rosemont-La Petite-Patrie,9,Mefait,-73.557706,45.595843,2,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0133,2026-04-21,Soir,Ville-Marie,9,Vol de vehicule a moteur,-73.720615,45.59721,7,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0134,2025-08-03,Jour,Rosemont-La Petite-Patrie,3,Introduction,-73.530587,45.577881,8,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0135,2025-10-07,Nuit,Rosemont-La Petite-Patrie,33,Mefait,-73.552029,45.49439,5,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0136,2025-08-16,Nuit,Ahuntsic-Cartierville,10,Mefait,-73.70701,45.574244,10,oui,oui,Dommage materiel ou vandalisme signale.,Critique
+SPVM-0137,2025-09-09,Soir,Ville-Marie,25,Vol de vehicule a moteur,-73.686815,45.60389,4,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0138,2026-01-18,Nuit,Mercier-Hochelaga-Maisonneuve,35,Vol qualifie,-73.525995,45.652113,0,non,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0139,2025-11-06,Soir,Rosemont-La Petite-Patrie,23,Introduction,-73.487378,45.474641,9,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0140,2026-03-13,Soir,Mercier-Hochelaga-Maisonneuve,39,Vol de vehicule a moteur,-73.674181,45.45357,0,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0141,2025-08-03,Jour,Ville-Marie,42,Vol qualifie,-73.567688,45.548916,13,oui,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0142,2025-08-12,Jour,Villeray-Saint-Michel-Parc-Extension,4,Mefait,-73.713625,45.558666,10,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0143,2026-02-11,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,39,Mefait,-73.528248,45.684704,8,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0144,2025-07-17,Nuit,Mercier-Hochelaga-Maisonneuve,33,Vol qualifie,-73.592686,45.632572,14,oui,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0145,2025-09-16,Nuit,Le Plateau-Mont-Royal,27,Introduction,-73.745528,45.561586,2,oui,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0146,2026-04-02,Jour,Villeray-Saint-Michel-Parc-Extension,31,Introduction,-73.513007,45.564115,15,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0147,2025-09-28,Soir,Ville-Marie,23,Introduction,-73.634182,45.682142,7,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0148,2025-08-27,Soir,Rosemont-La Petite-Patrie,17,Vol de vehicule a moteur,-73.518056,45.492147,7,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0149,2026-03-14,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,42,Introduction,-73.664707,45.515058,4,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0150,2025-08-20,Soir,Rosemont-La Petite-Patrie,12,Mefait,-73.695003,45.57011,12,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0151,2025-06-29,Jour,Le Plateau-Mont-Royal,48,Vol dans / sur vehicule,-73.559516,45.623377,12,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0152,2025-06-10,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,46,Vol dans / sur vehicule,-73.658622,45.569667,11,non,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0153,2026-04-22,Nuit,Ahuntsic-Cartierville,3,Introduction,-73.732698,45.474313,4,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0154,2025-09-09,Soir,Ville-Marie,13,Mefait,-73.695539,45.600496,3,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0155,2025-11-09,Soir,Ahuntsic-Cartierville,43,Vol de vehicule a moteur,-73.70749,45.699077,5,oui,non,Vehicule motorise declare vole.,Élevée
+SPVM-0156,2025-12-06,Soir,Mercier-Hochelaga-Maisonneuve,15,Mefait,-73.599039,45.57905,1,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0157,2025-12-09,Jour,Rosemont-La Petite-Patrie,33,Infraction entrainant la mort,-73.59917,45.555919,7,non,oui,Infraction grave ayant entraine un deces.,Critique
+SPVM-0158,2025-10-10,Nuit,Le Plateau-Mont-Royal,30,Vol qualifie,-73.684316,45.508502,14,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0159,2025-12-22,Soir,Rosemont-La Petite-Patrie,23,Vol qualifie,-73.690497,45.613341,3,non,non,"Vol avec menace, violence ou intimidation.",Moyenne
+SPVM-0160,2026-03-02,Soir,Rosemont-La Petite-Patrie,21,Vol dans / sur vehicule,-73.657662,45.57082,2,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0161,2026-02-04,Jour,Le Plateau-Mont-Royal,16,Introduction,-73.684645,45.486968,5,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0162,2025-08-28,Jour,Villeray-Saint-Michel-Parc-Extension,31,Vol dans / sur vehicule,-73.584267,45.631631,1,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0163,2025-08-10,Jour,Le Plateau-Mont-Royal,4,Vol dans / sur vehicule,-73.674328,45.474407,3,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0164,2025-09-09,Soir,Rosemont-La Petite-Patrie,21,Vol de vehicule a moteur,-73.626557,45.444907,4,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0165,2026-01-15,Soir,Ville-Marie,40,Introduction,-73.699469,45.486226,7,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0166,2026-03-01,Nuit,Le Plateau-Mont-Royal,9,Mefait,-73.519332,45.491093,7,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0167,2026-03-17,Soir,Rosemont-La Petite-Patrie,1,Vol de vehicule a moteur,-73.647161,45.452295,11,non,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0168,2026-03-10,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,14,Vol dans / sur vehicule,-73.737118,45.438703,6,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0169,2026-05-22,Soir,Villeray-Saint-Michel-Parc-Extension,8,Mefait,-73.498402,45.484737,7,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0170,2026-04-22,Soir,Le Plateau-Mont-Royal,40,Vol qualifie,-73.540819,45.53961,5,non,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0171,2026-03-11,Soir,Le Plateau-Mont-Royal,15,Vol dans / sur vehicule,-73.520797,45.43069,5,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0172,2025-09-08,Soir,Le Plateau-Mont-Royal,27,Mefait,-73.496532,45.62689,6,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0173,2026-02-14,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,26,Introduction,-73.549154,45.627425,11,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0174,2026-04-19,Nuit,Ahuntsic-Cartierville,25,Introduction,-73.721939,45.58925,4,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0175,2025-12-17,Soir,Le Plateau-Mont-Royal,30,Mefait,-73.740508,45.513484,2,oui,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0176,2025-07-11,Nuit,Villeray-Saint-Michel-Parc-Extension,28,Vol dans / sur vehicule,-73.590476,45.542398,10,non,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0177,2025-11-02,Soir,Rosemont-La Petite-Patrie,10,Vol dans / sur vehicule,-73.72582,45.499282,15,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0178,2025-12-30,Jour,Le Plateau-Mont-Royal,28,Introduction,-73.617178,45.629087,6,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0179,2025-07-06,Soir,Villeray-Saint-Michel-Parc-Extension,25,Mefait,-73.643417,45.457348,1,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0180,2026-04-27,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,9,Mefait,-73.677418,45.46452,5,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0181,2026-05-07,Nuit,Le Plateau-Mont-Royal,2,Introduction,-73.699297,45.415625,12,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0182,2026-05-25,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,14,Homicide,-73.747785,45.436157,10,non,oui,Homicide signale aux services policiers.,Critique
+SPVM-0183,2026-03-19,Jour,Le Plateau-Mont-Royal,18,Vol dans / sur vehicule,-73.660833,45.654628,15,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0184,2026-01-25,Soir,Villeray-Saint-Michel-Parc-Extension,29,Mefait,-73.71707,45.632762,5,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0185,2025-10-02,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,44,Vol de vehicule a moteur,-73.609292,45.694814,15,non,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0186,2025-06-25,Jour,Le Plateau-Mont-Royal,8,Infraction entrainant la mort,-73.652685,45.425105,4,non,non,Infraction grave ayant entraine un deces.,Critique
+SPVM-0187,2025-08-08,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,31,Vol dans / sur vehicule,-73.684366,45.690962,4,non,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0188,2025-07-16,Jour,Ville-Marie,4,Vol dans / sur vehicule,-73.658626,45.691199,2,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0189,2025-10-20,Nuit,Le Plateau-Mont-Royal,13,Vol dans / sur vehicule,-73.575946,45.510722,0,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0190,2026-02-24,Nuit,Ahuntsic-Cartierville,12,Vol de vehicule a moteur,-73.670427,45.612141,2,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0191,2025-10-12,Jour,Rosemont-La Petite-Patrie,41,Mefait,-73.528757,45.567066,3,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0192,2025-08-30,Soir,Rosemont-La Petite-Patrie,13,Mefait,-73.555329,45.600904,13,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0193,2026-03-27,Jour,Rosemont-La Petite-Patrie,3,Vol de vehicule a moteur,-73.608736,45.429337,6,oui,non,Vehicule motorise declare vole.,Élevée
+SPVM-0194,2025-07-17,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,38,Introduction,-73.645078,45.552074,8,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0195,2025-07-09,Jour,Le Plateau-Mont-Royal,24,Introduction,-73.525339,45.545737,1,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0196,2025-12-28,Jour,Rosemont-La Petite-Patrie,14,Vol de vehicule a moteur,-73.739024,45.430413,8,non,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0197,2025-08-20,Soir,Rosemont-La Petite-Patrie,48,Introduction,-73.581162,45.46188,1,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0198,2026-03-13,Nuit,Ahuntsic-Cartierville,39,Vol de vehicule a moteur,-73.64158,45.507879,2,oui,oui,Vehicule motorise declare vole.,Critique
+SPVM-0199,2025-08-17,Nuit,Mercier-Hochelaga-Maisonneuve,14,Infraction entrainant la mort,-73.554016,45.58644,6,non,non,Infraction grave ayant entraine un deces.,Critique
+SPVM-0200,2026-05-24,Nuit,Mercier-Hochelaga-Maisonneuve,9,Vol de vehicule a moteur,-73.740641,45.4925,6,oui,non,Vehicule motorise declare vole.,Élevée
+SPVM-0201,2025-09-13,Nuit,Le Plateau-Mont-Royal,37,Introduction,-73.527969,45.676543,1,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0202,2025-12-30,Jour,Rosemont-La Petite-Patrie,37,Introduction,-73.592818,45.477568,0,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0203,2026-04-14,Nuit,Mercier-Hochelaga-Maisonneuve,42,Vol dans / sur vehicule,-73.563809,45.577107,4,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0204,2026-02-05,Nuit,Le Plateau-Mont-Royal,42,Introduction,-73.637539,45.661671,4,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0205,2025-06-09,Jour,Villeray-Saint-Michel-Parc-Extension,10,Vol dans / sur vehicule,-73.597474,45.504781,7,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0206,2025-10-01,Nuit,Ahuntsic-Cartierville,48,Vol de vehicule a moteur,-73.710037,45.507489,3,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0207,2025-09-28,Nuit,Ahuntsic-Cartierville,13,Vol dans / sur vehicule,-73.561575,45.63099,14,non,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0208,2026-04-05,Nuit,Mercier-Hochelaga-Maisonneuve,27,Mefait,-73.565121,45.577045,1,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0209,2025-12-04,Nuit,Mercier-Hochelaga-Maisonneuve,29,Mefait,-73.542186,45.459084,13,non,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0210,2026-04-05,Nuit,Rosemont-La Petite-Patrie,4,Introduction,-73.545412,45.657302,11,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0211,2026-02-14,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,35,Infraction entrainant la mort,-73.628483,45.416597,6,oui,non,Infraction grave ayant entraine un deces.,Critique
+SPVM-0212,2025-06-27,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,3,Introduction,-73.745035,45.579071,10,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0213,2025-06-27,Nuit,Le Plateau-Mont-Royal,24,Introduction,-73.732019,45.601508,2,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0214,2025-07-31,Nuit,Villeray-Saint-Michel-Parc-Extension,6,Introduction,-73.505955,45.550552,7,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0215,2026-05-23,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,44,Introduction,-73.617718,45.625873,3,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0216,2026-05-17,Nuit,Le Plateau-Mont-Royal,18,Mefait,-73.509591,45.646309,2,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0217,2025-07-16,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,15,Introduction,-73.490636,45.58761,9,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0218,2026-03-23,Nuit,Mercier-Hochelaga-Maisonneuve,35,Mefait,-73.603597,45.46996,12,non,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0219,2026-03-13,Soir,Ville-Marie,5,Vol de vehicule a moteur,-73.710809,45.680579,6,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0220,2025-11-03,Soir,Rosemont-La Petite-Patrie,29,Vol dans / sur vehicule,-73.512364,45.530072,0,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0221,2025-07-26,Nuit,Ville-Marie,40,Infraction entrainant la mort,-73.483792,45.588914,2,oui,oui,Infraction grave ayant entraine un deces.,Critique
+SPVM-0222,2025-06-02,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,24,Vol dans / sur vehicule,-73.614372,45.585366,1,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0223,2026-01-14,Soir,Cote-des-Neiges-Notre-Dame-de-Grace,15,Vol qualifie,-73.543575,45.414354,3,oui,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0224,2025-12-17,Soir,Ville-Marie,16,Vol de vehicule a moteur,-73.515875,45.552083,1,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0225,2025-06-06,Jour,Mercier-Hochelaga-Maisonneuve,34,Mefait,-73.589672,45.562317,7,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0226,2026-05-07,Jour,Ahuntsic-Cartierville,19,Vol dans / sur vehicule,-73.645403,45.631896,14,oui,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0227,2026-03-21,Soir,Mercier-Hochelaga-Maisonneuve,42,Mefait,-73.735272,45.559921,2,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0228,2025-06-02,Jour,Mercier-Hochelaga-Maisonneuve,30,Introduction,-73.701703,45.581191,5,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0229,2025-09-13,Nuit,Ahuntsic-Cartierville,11,Mefait,-73.726967,45.615111,1,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0230,2026-03-19,Jour,Mercier-Hochelaga-Maisonneuve,46,Vol dans / sur vehicule,-73.517078,45.457016,13,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0231,2026-05-31,Nuit,Ahuntsic-Cartierville,49,Mefait,-73.507394,45.688526,12,oui,oui,Dommage materiel ou vandalisme signale.,Critique
+SPVM-0232,2025-10-01,Soir,Le Plateau-Mont-Royal,27,Introduction,-73.685773,45.58077,8,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0233,2026-02-27,Jour,Mercier-Hochelaga-Maisonneuve,4,Introduction,-73.528567,45.470215,12,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0234,2025-06-22,Soir,Ville-Marie,40,Mefait,-73.637422,45.461692,4,oui,non,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0235,2026-04-28,Soir,Ville-Marie,36,Vol de vehicule a moteur,-73.650486,45.519892,1,non,oui,Vehicule motorise declare vole.,Moyenne
+SPVM-0236,2026-04-07,Nuit,Ahuntsic-Cartierville,47,Mefait,-73.562126,45.587496,4,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0237,2025-12-02,Jour,Ville-Marie,40,Vol dans / sur vehicule,-73.608144,45.698557,7,non,non,Objet vole dans ou sur un vehicule.,Moyenne
+SPVM-0238,2026-04-02,Jour,Rosemont-La Petite-Patrie,30,Vol dans / sur vehicule,-73.671568,45.466131,10,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0239,2026-02-18,Nuit,Ville-Marie,19,Vol de vehicule a moteur,-73.577874,45.413276,1,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0240,2026-05-18,Jour,Le Plateau-Mont-Royal,13,Vol de vehicule a moteur,-73.643067,45.574987,2,non,oui,Vehicule motorise declare vole.,Moyenne
+SPVM-0241,2025-08-31,Soir,Le Plateau-Mont-Royal,30,Vol qualifie,-73.708046,45.543579,8,oui,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0242,2025-12-02,Jour,Villeray-Saint-Michel-Parc-Extension,10,Vol qualifie,-73.693769,45.608793,13,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0243,2025-12-26,Nuit,Le Plateau-Mont-Royal,21,Vol qualifie,-73.699408,45.443885,10,non,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0244,2026-03-04,Jour,Ville-Marie,24,Introduction,-73.66829,45.562279,3,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0245,2026-02-24,Soir,Villeray-Saint-Michel-Parc-Extension,31,Introduction,-73.619681,45.555016,15,oui,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0246,2026-05-14,Soir,Ville-Marie,25,Vol qualifie,-73.567286,45.448488,2,non,non,"Vol avec menace, violence ou intimidation.",Moyenne
+SPVM-0247,2026-05-09,Jour,Ville-Marie,34,Vol qualifie,-73.72649,45.545394,0,non,non,"Vol avec menace, violence ou intimidation.",Moyenne
+SPVM-0248,2026-01-11,Nuit,Villeray-Saint-Michel-Parc-Extension,21,Vol dans / sur vehicule,-73.663362,45.465838,12,non,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0249,2026-02-16,Nuit,Villeray-Saint-Michel-Parc-Extension,23,Vol dans / sur vehicule,-73.581805,45.559078,0,oui,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0250,2026-03-27,Jour,Rosemont-La Petite-Patrie,31,Mefait,-73.65854,45.538658,1,non,oui,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0251,2025-06-13,Nuit,Ville-Marie,29,Introduction,-73.509356,45.592547,4,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0252,2026-04-13,Soir,Rosemont-La Petite-Patrie,20,Mefait,-73.533365,45.612594,5,oui,non,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0253,2026-02-28,Nuit,Ville-Marie,43,Vol dans / sur vehicule,-73.680326,45.5154,3,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0254,2026-01-08,Soir,Le Plateau-Mont-Royal,39,Vol de vehicule a moteur,-73.620764,45.655272,2,oui,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0255,2025-08-03,Soir,Rosemont-La Petite-Patrie,16,Introduction,-73.668428,45.543683,7,oui,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0256,2025-10-22,Nuit,Rosemont-La Petite-Patrie,22,Mefait,-73.590438,45.637451,1,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0257,2026-03-03,Soir,Rosemont-La Petite-Patrie,26,Vol de vehicule a moteur,-73.600126,45.648387,1,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0258,2025-08-08,Nuit,Ahuntsic-Cartierville,1,Vol dans / sur vehicule,-73.725556,45.64694,15,non,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0259,2025-12-30,Nuit,Villeray-Saint-Michel-Parc-Extension,44,Introduction,-73.694471,45.664453,7,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0260,2026-03-28,Soir,Le Plateau-Mont-Royal,4,Vol qualifie,-73.483666,45.527217,9,oui,oui,"Vol avec menace, violence ou intimidation.",Critique
+SPVM-0261,2025-11-12,Nuit,Le Plateau-Mont-Royal,21,Vol qualifie,-73.686485,45.613644,0,non,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0262,2025-11-29,Soir,Ville-Marie,10,Mefait,-73.712451,45.571072,11,oui,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0263,2026-03-24,Jour,Le Plateau-Mont-Royal,9,Homicide,-73.51108,45.600799,1,oui,non,Homicide signale aux services policiers.,Critique
+SPVM-0264,2026-02-26,Soir,Ville-Marie,39,Vol de vehicule a moteur,-73.628488,45.513039,7,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0265,2025-09-27,Nuit,Ahuntsic-Cartierville,24,Vol dans / sur vehicule,-73.740965,45.420981,14,non,oui,Objet vole dans ou sur un vehicule.,Critique
+SPVM-0266,2025-07-14,Nuit,Ahuntsic-Cartierville,43,Vol dans / sur vehicule,-73.585281,45.481117,5,non,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0267,2025-10-04,Nuit,Ville-Marie,47,Introduction,-73.623405,45.558672,13,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0268,2026-01-19,Jour,Le Plateau-Mont-Royal,41,Vol dans / sur vehicule,-73.667901,45.637656,2,non,non,Objet vole dans ou sur un vehicule.,Faible
+SPVM-0269,2026-01-23,Jour,Mercier-Hochelaga-Maisonneuve,40,Vol dans / sur vehicule,-73.729247,45.637291,6,oui,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0270,2025-10-16,Soir,Le Plateau-Mont-Royal,12,Mefait,-73.590222,45.453829,9,oui,oui,Dommage materiel ou vandalisme signale.,Élevée
+SPVM-0271,2026-03-19,Nuit,Le Plateau-Mont-Royal,10,Vol de vehicule a moteur,-73.657431,45.434476,10,non,oui,Vehicule motorise declare vole.,Critique
+SPVM-0272,2025-12-07,Jour,Villeray-Saint-Michel-Parc-Extension,42,Vol dans / sur vehicule,-73.577855,45.471148,11,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0273,2025-09-02,Jour,Le Plateau-Mont-Royal,25,Vol de vehicule a moteur,-73.548539,45.628204,4,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0274,2025-10-15,Soir,Ville-Marie,44,Vol de vehicule a moteur,-73.746797,45.678895,10,non,oui,Vehicule motorise declare vole.,Élevée
+SPVM-0275,2026-04-12,Soir,Le Plateau-Mont-Royal,42,Infraction entrainant la mort,-73.676401,45.488395,4,non,non,Infraction grave ayant entraine un deces.,Critique
+SPVM-0276,2025-06-22,Jour,Rosemont-La Petite-Patrie,5,Mefait,-73.701423,45.568808,13,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0277,2026-05-03,Nuit,Ahuntsic-Cartierville,43,Mefait,-73.740809,45.589625,0,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0278,2025-08-16,Jour,Villeray-Saint-Michel-Parc-Extension,8,Introduction,-73.572773,45.67097,9,oui,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0279,2025-06-12,Nuit,Ville-Marie,21,Introduction,-73.481283,45.633114,9,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0280,2026-03-02,Soir,Le Plateau-Mont-Royal,5,Introduction,-73.680276,45.645712,6,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0281,2026-02-10,Nuit,Mercier-Hochelaga-Maisonneuve,42,Homicide,-73.711154,45.632925,10,non,oui,Homicide signale aux services policiers.,Critique
+SPVM-0282,2025-09-20,Jour,Ahuntsic-Cartierville,42,Vol qualifie,-73.540146,45.415442,2,non,oui,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0283,2025-09-23,Soir,Ville-Marie,28,Introduction,-73.594847,45.559461,0,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Moyenne
+SPVM-0284,2025-11-30,Soir,Mercier-Hochelaga-Maisonneuve,44,Vol qualifie,-73.619842,45.574501,5,non,non,"Vol avec menace, violence ou intimidation.",Élevée
+SPVM-0285,2025-08-22,Jour,Le Plateau-Mont-Royal,25,Mefait,-73.671711,45.468905,0,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0286,2026-02-23,Jour,Ville-Marie,47,Introduction,-73.551462,45.450583,4,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0287,2026-05-14,Soir,Rosemont-La Petite-Patrie,4,Mefait,-73.628687,45.698792,4,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0288,2025-08-31,Jour,Le Plateau-Mont-Royal,48,Vol de vehicule a moteur,-73.62624,45.606643,0,non,non,Vehicule motorise declare vole.,Faible
+SPVM-0289,2025-06-07,Nuit,Rosemont-La Petite-Patrie,9,Mefait,-73.502135,45.423282,4,non,non,Dommage materiel ou vandalisme signale.,Faible
+SPVM-0290,2026-04-04,Soir,Ahuntsic-Cartierville,39,Introduction,-73.732731,45.647066,6,non,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0291,2025-06-16,Nuit,Villeray-Saint-Michel-Parc-Extension,35,Vol dans / sur vehicule,-73.566833,45.504028,5,non,non,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0292,2025-11-24,Nuit,Cote-des-Neiges-Notre-Dame-de-Grace,11,Mefait,-73.545461,45.458735,4,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0293,2025-09-25,Jour,Mercier-Hochelaga-Maisonneuve,1,Mefait,-73.540031,45.414533,9,non,oui,Dommage materiel ou vandalisme signale.,Moyenne
+SPVM-0294,2026-02-16,Jour,Ahuntsic-Cartierville,41,Introduction,-73.541408,45.610784,14,non,oui,Introduction signalee dans un batiment residentiel ou commercial.,Critique
+SPVM-0295,2025-07-23,Jour,Le Plateau-Mont-Royal,41,Vol dans / sur vehicule,-73.589007,45.617988,10,non,oui,Objet vole dans ou sur un vehicule.,Élevée
+SPVM-0296,2026-04-14,Nuit,Villeray-Saint-Michel-Parc-Extension,24,Vol de vehicule a moteur,-73.718273,45.563758,8,non,oui,Vehicule motorise declare vole.,Critique
+SPVM-0297,2025-10-02,Soir,Villeray-Saint-Michel-Parc-Extension,12,Vol de vehicule a moteur,-73.709711,45.654697,7,oui,oui,Vehicule motorise declare vole.,Critique
+SPVM-0298,2025-10-12,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,7,Vol de vehicule a moteur,-73.583459,45.668123,4,non,non,Vehicule motorise declare vole.,Moyenne
+SPVM-0299,2025-08-09,Soir,Ville-Marie,27,Introduction,-73.686469,45.538998,5,oui,non,Introduction signalee dans un batiment residentiel ou commercial.,Élevée
+SPVM-0300,2026-02-09,Jour,Cote-des-Neiges-Notre-Dame-de-Grace,31,Vol de vehicule a moteur,-73.638599,45.467987,5,non,non,Vehicule motorise declare vole.,Moyenne
