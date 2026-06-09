@@ -1,97 +1,82 @@
-# Système expert de priorisation des incidents informatiques
+# Crimes Analysis QC
 
-## 1. Présentation du projet
+Application Streamlit de démonstration pour analyser et prioriser des crimes synthétiques inspirés des champs SPVM. Le projet conserve aussi le mode original de priorisation des incidents TI.
 
-Ce projet est une application Python qui analyse des incidents informatiques fictifs afin de leur attribuer automatiquement une priorité. Il utilise un système expert basé sur des faits, des règles IF-THEN, un score calculé et une explication de la décision.
+> Les données SPVM de ce projet sont synthétiques. Elles ne proviennent pas du portail officiel de données ouvertes.
 
-## 2. Objectif de l’application
+## Fonctionnalités
 
-L'objectif est d'aider une équipe de support TI à classer les incidents selon leur urgence. L'application lit un fichier CSV, applique un moteur de règles, calcule un score, attribue une priorité finale et explique les règles déclenchées.
+- Génération de données synthétiques pour les crimes SPVM et les incidents TI.
+- Analyse par système expert avec règles IF-THEN.
+- Calcul d'un score et d'une priorité : `Faible`, `Moyenne`, `Élevée`, `Critique`.
+- Tableau filtrable par quartier, catégorie et priorité.
+- Statistiques Montréal : volume affiché, crimes critiques, crimes de nuit, score moyen, catégorie dominante et quartier le plus touché.
+- Carte Leaflet sans WebGL, limitée au Québec, avec points SPVM concentrés à Montréal.
+- Détail explicatif pour chaque crime ou incident analysé.
 
-Les priorités possibles sont :
-
-- Faible
-- Moyenne
-- Élevée
-- Critique
-
-## 3. Structure du projet
+## Structure
 
 ```text
-systeme-expert-incidents-ti/
+.
 ├── app.py
 ├── generer_donnees.py
 ├── moteur_regles.py
+├── moteur_regles_crimes.py
 ├── incidents_ti_synthetiques.csv
+├── crimes_spvm_synthetiques.csv
 ├── requirements.txt
-├── README.md
-└── captures/
-    ├── 01_tableau_principal.png
-    ├── 02_graphiques.png
-    └── 03_analyse_incident.png
+└── README.md
 ```
 
-## 4. Description des données
+## Données
 
-Le fichier `incidents_ti_synthetiques.csv` contient 200 incidents informatiques fictifs.
+`crimes_spvm_synthetiques.csv` contient 300 crimes synthétiques avec les colonnes principales suivantes :
 
-Les colonnes sont :
+- `crime_id`
+- `date_evenement`
+- `quart`
+- `quartier`
+- `pdq`
+- `categorie`
+- `longitude`
+- `latitude`
+- `signalements_30j`
+- `proximite_ecole`
+- `recurrence_lieu`
+- `description`
+- `priorite_reference`
 
-- `incident_id` : identifiant unique de l'incident.
-- `date_creation` : date fictive de création.
-- `departement` : département touché.
-- `categorie` : type de problème informatique.
-- `nombre_utilisateurs_touches` : nombre d'utilisateurs affectés.
-- `service_bloque` : indique si le service est bloqué.
-- `risque_securite` : indique si un risque de sécurité existe.
-- `impact_financier` : niveau d'impact financier estimé.
-- `solution_contournement` : indique si une solution temporaire existe.
-- `anciennete_incident_h` : ancienneté de l'incident en heures.
-- `description` : description courte de l'incident.
-- `priorite_reference` : priorité fictive de référence.
+Les coordonnées sont générées autour de centres approximatifs de quartiers montréalais pour éviter des points incohérents sur la carte.
 
-## 5. Règles utilisées
+`incidents_ti_synthetiques.csv` contient 200 incidents informatiques fictifs utilisés par le mode original de l'application.
 
-Le moteur applique les règles suivantes :
+## Règles Crimes SPVM
 
-- R1 : si `risque_securite = oui`, ajouter 50 points.
-- R2 : si `service_bloque = oui`, ajouter 30 points.
-- R3 : si `nombre_utilisateurs_touches >= 20`, ajouter 30 points.
-- R4 : si `nombre_utilisateurs_touches` est entre 5 et 19, ajouter 15 points.
-- R5 : si `impact_financier = élevé`, ajouter 25 points.
-- R6 : si `impact_financier = moyen`, ajouter 10 points.
-- R7 : si `solution_contournement = non`, ajouter 20 points.
-- R8 : si `anciennete_incident_h > 24`, ajouter 15 points.
-- R9 : si `solution_contournement = oui`, retirer 10 points.
-- R10 : si `nombre_utilisateurs_touches = 1`, retirer 10 points.
-- R11 : si `departement = Direction` et `service_bloque = oui`, ajouter 20 points.
-- R12 : si `categorie = Sécurité`, ajouter 30 points.
+Le moteur `moteur_regles_crimes.py` ajoute ou retire des points selon les facteurs suivants :
 
-## 6. Méthode de calcul du score
+- Crime très grave : `Homicide` ou `Infraction entrainant la mort`.
+- Crime à risque : `Vol qualifie` ou `Introduction`.
+- Crime lié aux véhicules.
+- Événement de nuit.
+- Récurrence locale sur 30 jours.
+- Proximité d'une école.
+- Lieu récurrent.
+- Méfait sans aggravant majeur.
 
-Chaque incident est analysé à partir de ses caractéristiques. Les règles déclenchées ajoutent ou retirent des points au score.
+La priorité est calculée ainsi :
 
-Si le score devient négatif, il est ramené à 0.
+- 0 à 20 : `Faible`
+- 21 à 45 : `Moyenne`
+- 46 à 75 : `Élevée`
+- 76 et plus : `Critique`
 
-La priorité finale est déterminée ainsi :
+## Installation
 
-- 0 à 20 : Faible
-- 21 à 45 : Moyenne
-- 46 à 75 : Élevée
-- 76 et plus : Critique
-
-## 7. Instructions d’installation
-
-Créer un environnement virtuel :
+Créer et activer l'environnement virtuel :
 
 ```bash
 python -m venv .venv
-```
-
-Activer l'environnement virtuel sous Windows :
-
-```bash
-.venv\Scripts\activate
+source .venv/bin/activate
 ```
 
 Installer les dépendances :
@@ -100,52 +85,46 @@ Installer les dépendances :
 pip install -r requirements.txt
 ```
 
-## 8. Instructions d’exécution
-
-Générer les données synthétiques :
+## Générer les données
 
 ```bash
 python generer_donnees.py
 ```
 
-Lancer l'application Streamlit :
+Cette commande génère :
+
+- `incidents_ti_synthetiques.csv`
+- `crimes_spvm_synthetiques.csv`
+
+## Lancer l'application
 
 ```bash
 streamlit run app.py
 ```
 
-## 9. Exemple d’incident analysé
+Ouvrir ensuite :
 
-Exemple :
+```text
+http://localhost:8501
+```
 
-- Département : Finance
-- Catégorie : Application inaccessible
-- Nombre d'utilisateurs touchés : 38
-- Service bloqué : oui
-- Risque de sécurité : non
-- Impact financier : élevé
-- Solution de contournement : non
-- Ancienneté : 2 heures
+Dans la barre latérale, choisir :
 
-Règles déclenchées :
+- `Crimes SPVM` pour l'analyse des crimes et la carte Québec.
+- `Incidents TI` pour le mode original.
 
-- R2 : service bloqué = oui, +30 points.
-- R3 : nombre d'utilisateurs touchés >= 20, +30 points.
-- R5 : impact financier élevé, +25 points.
-- R7 : aucune solution de contournement, +20 points.
+## Carte
 
-Score total : 105.
+La carte utilise Leaflet dans un composant HTML Streamlit. Elle ne dépend pas de WebGL, ce qui évite les erreurs du type `Failed to create WebGL context`.
 
-Priorité finale : Critique.
+La navigation est limitée aux bornes approximatives du Québec. Les points affichés représentent les crimes synthétiques générés autour de quartiers de Montréal.
 
-L'incident est critique parce qu'il bloque un service, touche un grand nombre d'utilisateurs, a un impact financier élevé et ne dispose pas d'une solution de contournement.
+## GitHub
 
-## 10. Limites du système
+Pour éviter de saisir le token GitHub à chaque push avec HTTPS :
 
-Ce système repose sur des règles fixes définies à l'avance. Il ne découvre pas automatiquement de nouveaux comportements et ne s'adapte pas seul à l'évolution des incidents.
+```bash
+git config --global credential.helper store
+```
 
-Si le nombre de règles augmente fortement, le système peut devenir plus difficile à maintenir, à tester et à expliquer. Une approche de Machine Learning pourrait être plus adaptée si l'organisation disposait d'un grand historique d'incidents réels et voulait apprendre automatiquement des tendances à partir des données.
-# systeme-expert-incidents-ti
-# crimes-analisis-qc
-# crimes-analisis-qc
-# crimes-analisis-qc
+Ensuite, au prochain `git push`, utiliser le Personal Access Token GitHub comme mot de passe. Git le conservera pour les prochains push.

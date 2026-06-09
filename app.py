@@ -274,14 +274,30 @@ def afficher_carte_crimes(df):
       <div id="map"></div>
       <script>
         const points = {points_json};
-        const map = L.map('map', {{ preferCanvas: false, zoomControl: true }});
+        const quebecBounds = L.latLngBounds([45.0, -79.8], [62.6, -57.1]);
+        const map = L.map('map', {{
+          preferCanvas: false,
+          zoomControl: true,
+          maxBounds: quebecBounds,
+          maxBoundsViscosity: 1.0,
+          minZoom: 4,
+          maxZoom: 13,
+          worldCopyJump: false
+        }});
         L.tileLayer('https://{{s}}.tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png', {{
-          maxZoom: 18,
+          bounds: quebecBounds,
+          minZoom: 4,
+          maxZoom: 13,
+          noWrap: true,
           attribution: '&copy; OpenStreetMap'
         }}).addTo(map);
 
-        const quebecBounds = L.latLngBounds([45.0, -79.8], [62.6, -57.1]);
         map.fitBounds(quebecBounds);
+        L.rectangle(quebecBounds, {{
+          color: '#1f6f8b',
+          fill: false,
+          weight: 1
+        }}).addTo(map);
 
         points.forEach((point) => {{
           const marker = L.circleMarker([point.latitude, point.longitude], {{
@@ -323,7 +339,7 @@ def afficher_carte_crimes(df):
     )
 
     st.caption(
-        "Carte Leaflet sans WebGL : la vue est cadrée sur le Québec; les points SPVM sont concentrés à Montréal."
+        "Carte Leaflet sans WebGL : la navigation est limitée au Québec; les points SPVM sont concentrés à Montréal."
     )
 
 
